@@ -1,0 +1,26 @@
+{
+  "lab1": {
+    "clean_kernels": 2,
+    "code_cells": 14,
+    "figures": 3,
+    "sha256_outputs": "2a1fcf61e1761a6998af8ade038302dc521baf057cc53b9f4071c38f16fb2a6f"
+  },
+  "lab2": {
+    "clean_kernels": 2,
+    "code_cells": 14,
+    "figures": 3,
+    "sha256_outputs": "e60c4145a3313b5099d3289dbc56c9c736f18dbc124a3ee68aa3c262b45e09aa"
+  },
+  "lab3": {
+    "clean_kernels": 2,
+    "code_cells": 14,
+    "figures": 4,
+    "sha256_outputs": "7af55a48f05edaf1074d35714d4cb1ac0c2f25ae56de2d5ae0c73cac0b29bcad"
+  },
+  "lab4": {
+    "clean_kernels": 2,
+    "code_cells": 11,
+    "figures": 2,
+    "sha256_outputs": "f026178668eb325c673a33f82c451c6859c5e7a6dbc30126a87177a213b7ea86"
+  }
+}
